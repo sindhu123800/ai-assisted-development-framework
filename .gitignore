@@ -1,0 +1,27 @@
+
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+# Node
+node_modules/
+dist/
+coverage/
+.npm/
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+.coverage
+.pytest_cache/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/

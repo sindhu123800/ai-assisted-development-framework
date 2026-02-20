@@ -1,0 +1,6 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Documentation
+    url: ./../../docs/GitHub_Repository_Standards.md
+    about: Read the repo standards first.

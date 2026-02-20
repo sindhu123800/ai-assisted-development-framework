@@ -1,0 +1,38 @@
+
+name: Feature Request
+description: Suggest a new enhancement or capability
+title: "[FEATURE] - "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 🌟 Feature description
+      description: Clear, concise summary of the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 🧩 Problem / Need
+      description: Why do we need this?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 🛠 Proposed solution
+      description: High-level proposal. Add diagrams/links if helpful.
+  - type: checkboxes
+    id: acceptance
+    attributes:
+      label: 🧪 Acceptance criteria
+      options:
+        - label: Behavior 1
+        - label: Behavior 2
+        - label: Docs updated
+  - type: textarea
+    id: ai-context
+    attributes:
+      label: 🤖 AI context (optional)
+      description: How should AI assistance be used (scaffolding, tests, codegen)?

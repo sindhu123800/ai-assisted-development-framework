@@ -1,0 +1,51 @@
+
+name: Bug Report
+description: Report a reproducible issue
+title: "[BUG] - "
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 🐞 What happened?
+      description: Clear description of the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: ▶️ Steps to reproduce
+      description: Numbered steps to reproduce the bug.
+      placeholder: |
+        1. Go to ...
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 📈 Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 📉 Actual behavior
+    validations:
+      required: true
+  - type: input
+    id: branch
+    attributes:
+      label: 🔀 Branch
+      placeholder: dev / feature/...
+  - type: textarea
+    id: env
+    attributes:
+      label: 🧪 Environment
+      description: OS, logs, screenshots.
+  - type: textarea
+    id: ai-notes
+    attributes:
+      label: 🤖 AI notes (optional)
+      description: Was this code AI-generated? Tool/model name.
